@@ -1,0 +1,12 @@
+{
+  "All": {
+    "Branch_A": [
+      "DEMO"
+    ],
+    "Branch_B": {
+      "Shared": [
+        "DEMO"
+      ]
+    }
+  }
+}

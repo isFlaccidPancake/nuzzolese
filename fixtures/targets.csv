@@ -1,0 +1,3 @@
+target_id,gene,transcript_id,chrom,start,end,strand,length_bp
+T1,DEMO,SYNTHETIC,chr1,100,102,+,2
+T2,DEMO,SYNTHETIC,chr1,200,208,+,8

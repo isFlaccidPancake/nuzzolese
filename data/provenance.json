@@ -1,0 +1,61 @@
+{
+  "dataset": "PanelQC educational subset of gnomAD v4.0 exome aggregate coverage",
+  "prepared_date": "2026-12-08",
+  "assembly": "GRCh38",
+  "counts": {
+    "genes": 78,
+    "coding_segments": 2213,
+    "positions": 421311,
+    "fraction_thresholds": [
+      10,
+      20,
+      30,
+      50,
+      100
+    ]
+  },
+  "coordinates": {
+    "targets": "0-based, half-open",
+    "coverage": "1-based"
+  },
+  "source_annotation": {
+    "url": "https://hgdownload.soe.ucsc.edu/goldenPath/hg38/database/ncbiRefSeq.txt.gz",
+    "download_sha256": "7d87cce75dbc8276f7f8f199d6851e831a2d7060895145cfcef3ca333eb1e611",
+    "selected_records_sha256": "e538d262c627993c0a12ccad2438e951b306354c3cc82bc0e8e983cad242d56e"
+  },
+  "transcript_selection": "For each listed gene, select primary-chromosome NM_ transcript with maximum sum of exon intersections with CDS. Break ties by transcript accession in ascending lexicographic order. No MANE/canonical claim.",
+  "source_coverage": {
+    "mean_depth": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.mean.bw",
+    "median_depth": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.median.bw",
+    "fraction_ge_10x": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.over_10.bw",
+    "fraction_ge_20x": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.over_20.bw",
+    "fraction_ge_30x": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.over_30.bw",
+    "fraction_ge_50x": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.over_50.bw",
+    "fraction_ge_100x": "https://hgdownload.soe.ucsc.edu/gbdb/hg38/gnomAD/coverage/v4-exome/gnomad.coverage.over_100.bw"
+  },
+  "extraction": "pybigtools 0.3.0 exact=True, fillna=None; interval values expanded to coding positions. No synthetic data, zero filling, interpolation or imputation in main dataset. Float values exported with 17 significant digits.",
+  "missing_values_by_column": {
+    "mean_depth": 306,
+    "median_depth": 306,
+    "fraction_ge_10x": 306,
+    "fraction_ge_20x": 306,
+    "fraction_ge_30x": 306,
+    "fraction_ge_50x": 306,
+    "fraction_ge_100x": 306
+  },
+  "validation": {
+    "no_duplicate_genomic_positions": true,
+    "target_counts_match": true,
+    "finite_nonnegative_observed_depth": true,
+    "fraction_ranges_and_monotonicity": true,
+    "TSV_float_round_trip": true
+  },
+  "licence": "Open Database License 1.0 (ODbL), for gnomAD-derived data",
+  "licence_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "gnomAD Consortium; coverage distribution hosted by UCSC Genome Browser; gene coordinates from NCBI RefSeq via UCSC.",
+  "checksums": {
+    "coverage.tsv.gz": "38a0acb3babdf8eb0b57b753f4f584fc7d0e154220a6dea020c07e098bf48be8",
+    "targets.csv": "25029a12ac6333b196e7376c48c02f83a543310d4f8f760285950b9caf494d5d",
+    "panels.json": "3a5e8ee777f41f45e75a2b34902eb85411900e70c36b499020c4570311578ad9"
+  }
+}
